@@ -1,0 +1,16 @@
+{
+  "name": "camille-render-keepalive",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "scripts": {
+    "deploy": "cf deploy",
+    "dev": "cf dev",
+    "build": "cf build",
+    "typegen": "cf workers types"
+  },
+  "devDependencies": {
+    "cf": "^1.4.0",
+    "wrangler": "^4.177.0"
+  }
+}

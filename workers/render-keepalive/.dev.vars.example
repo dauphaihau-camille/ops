@@ -1,0 +1,2 @@
+API_ORIGIN=https://api.camille.hau.sarl
+KEEPALIVE_TIMEOUT_MS=10000

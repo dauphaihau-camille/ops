@@ -1,0 +1,15 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "camille-render-keepalive",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-05-29",
+  "workers_dev": true,
+  "preview_urls": false,
+  "triggers": {
+    "crons": ["*/10 * * * *"]
+  },
+  "vars": {
+    "API_ORIGIN": "https://api.camille.hau.sarl",
+    "KEEPALIVE_TIMEOUT_MS": "10000"
+  }
+}
